@@ -6,7 +6,7 @@ import 'package:device_info_plus/device_info_plus.dart';
 
 import 'package:utility/format.dart';
 
-import 'package:utility/crypto.dart';
+import 'package:utility/admin_crypto.dart';
 
 Map<String, String> Get_Times() {
   String now_date = date_to_string_yyyyMMdd('-', DateTime.now());
@@ -45,8 +45,8 @@ void saveLogLoginFailure(String number, String pass, [Map<String, dynamic>? else
   Map<String, String> date_time = Get_Times();
 
   try {
-    String crypt_id = cryption(true, number);
-    String crypt_pass = cryption(true, pass);
+    String crypt_id = encryptForAdmin(number);
+    String crypt_pass = encryptForAdmin(pass);
     String timeToString = time_to_string('hms', DateTime.now());
     Map<String, dynamic> data = {
       date_time['time'] ?? '': {'id': crypt_id, 'pw': crypt_pass, 'time': timeToString},
@@ -71,7 +71,7 @@ void saveLogJoinFailure(Map<String, dynamic> data) async {
     Map<String, dynamic> cryptData = {};
     data.forEach(
       (key, value) {
-        cryptData[key] = cryption(true, value);
+        cryptData[key] = encryptForAdmin(value.toString());
       },
     );
 
