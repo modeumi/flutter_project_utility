@@ -5,7 +5,9 @@ import 'package:get/get.dart';
 
 class SecureStorage extends GetxController {
   FlutterSecureStorage storage = const FlutterSecureStorage(
-    aOptions: AndroidOptions(encryptedSharedPreferences: true),
+    // 11.x부터 encryptedSharedPreferences 파라미터가 제거됐다. 기본 생성자가 이미
+    // AES-GCM + RSA 키 래핑으로 암호화하므로 별도 옵션 없이도 동일한 보안 수준이다.
+    aOptions: AndroidOptions(),
     iOptions: IOSOptions(accessibility: KeychainAccessibility.first_unlock_this_device),
   );
   ToastMessage toast = ToastMessage();
