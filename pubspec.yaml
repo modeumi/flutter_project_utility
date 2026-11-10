@@ -18,7 +18,7 @@ dependencies:
   carousel_slider: ^5.0.0
   oktoast: ^3.4.0 # 해당 패키지도 전 프로젝트 사용하나 대중적인것으로 변경 고민
   device_info_plus: ^13.1.0
-  permission_handler: ^12.0.1
+  permission_handler: ^12.0.3 # 13.x부터 permission_handler_android가 Android SDK 37을 요구해 compileSdk 36인 앱들이 깨진다
   url_launcher: ^6.3.2
   widget_zoom: ^0.0.4
   flutter_widget_from_html: ^0.17.0
@@ -35,20 +35,20 @@ dependencies:
   pointycastle: ^3.9.1 # admin_crypto.dart 의 RSA 키 타입 (encrypt 가 이미 쓰는 버전)
   flutter_dotenv: ^6.0.1
   flutter_screenutil: ^5.9.3
-  flutter_local_notifications: ^22.0.1
+  flutter_local_notifications: ^22.3.3 # 23.x부터 Android SDK 37을 요구해 compileSdk 36인 앱들이 깨진다
   package_info_plus: ^10.1.0 # 자동 업데이트 관련 패키지
   intl: ^0.20.2
   terminate_restart: ^1.0.11 # 앱 강제 종료 및 재실행 
 
   # 데이터 디바이스 저장 패키지
-  flutter_secure_storage: ^10.3.1 # 해당 패키지는 일부 프로젝트만 사용중
+  flutter_secure_storage: ^11.2.0 # 해당 패키지는 일부 프로젝트만 사용중
   shared_preferences: ^2.3.3
 
   # firebase 필수 패키지
-  firebase_core: ^4.0.0
-  cloud_firestore: ^6.0.0
-  firebase_remote_config: ^6.0.0
-  firebase_messaging: ^16.0.0
+  firebase_core: ^5.1.0
+  cloud_firestore: ^7.1.0
+  firebase_remote_config: ^7.0.1
+  firebase_messaging: ^17.0.1
   toastification: ^3.0.3
 
 dev_dependencies:
