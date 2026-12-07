@@ -21,7 +21,7 @@ class _VersionUpdateState extends State<VersionUpdate> {
       width: 1.0.sw,
       height: 1.0.sh,
       padding: const EdgeInsets.symmetric(horizontal: 10),
-      decoration: BoxDecoration(color: Colors.grey.withOpacity(0.6)),
+      decoration: BoxDecoration(color: Colors.grey.withValues(alpha: 0.6)),
       child: Center(
         child: Container(
           width: 1.0.sw * 0.9,
