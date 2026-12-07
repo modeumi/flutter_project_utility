@@ -4,7 +4,7 @@ import 'package:utility/color.dart';
 import 'package:utility/import_package.dart';
 import 'package:utility/textstyle.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class VersionUpdate extends StatefulWidget {
   final VoidCallback? action;
