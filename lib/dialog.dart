@@ -1,6 +1,6 @@
 import 'package:utility/textstyle.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 Widget Show_Dialog(Widget title, Widget content, VoidCallback action, VoidCallback cancle, TextStyle approval,
     [bool? disable_cancle, String? apply_text, String? cancle_text, bool? disableButton]) {
