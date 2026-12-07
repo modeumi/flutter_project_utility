@@ -1,4 +1,7 @@
-import 'package:flutter/material.dart';
+// toastification 이 아직 flutter/material 타입을 받아서 progressBarTheme 만 그쪽 타입으로 넘긴다
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart' as legacy_material show ProgressIndicatorThemeData;
+import 'package:material_ui/material_ui.dart';
 import 'package:toastification/toastification.dart';
 import 'package:utility/alert_message.dart';
 
@@ -41,7 +44,7 @@ ToastificationItem TopToast(BuildContext context, String type, String content) {
     alignment: Alignment.topCenter,
     autoCloseDuration: const Duration(seconds: 4),
     showProgressBar: true,
-    progressBarTheme: ProgressIndicatorThemeData(
+    progressBarTheme: legacy_material.ProgressIndicatorThemeData(
       color: baseColor,
       linearTrackColor: baseColor.withValues(alpha: 0.2),
     ),
