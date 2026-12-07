@@ -24,7 +24,7 @@ class ToastMessage {
                   color: Colors.grey,
                 ),
                 borderRadius: BorderRadius.circular(20),
-                color: back_grey.withOpacity(0.7)),
+                color: back_grey.withValues(alpha: 0.7)),
             child: Center(
               child: AutoSizeText(
                 textAlign: TextAlign.center,
