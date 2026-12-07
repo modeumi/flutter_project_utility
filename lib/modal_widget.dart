@@ -16,7 +16,7 @@ class ModalWidget extends StatefulWidget {
   final String? cancleButtonContent;
   final Widget? customWidget;
   const ModalWidget(
-      {Key? key,
+      {super.key,
       required this.title,
       this.content,
       this.contentWidget,
@@ -26,8 +26,7 @@ class ModalWidget extends StatefulWidget {
       this.cancle,
       this.submitButtonContent,
       this.cancleButtonContent,
-      this.customWidget})
-      : super(key: key);
+      this.customWidget});
 
   @override
   State<ModalWidget> createState() => _ModalWidgetState();
